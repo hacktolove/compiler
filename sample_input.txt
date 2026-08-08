@@ -1,0 +1,27 @@
+// This is a sample source file used to test the lexical analyzer
+#include <stdio.h>
+
+/* This block comment
+   should be completely removed */
+
+int total = 100;
+float price = 10.5;
+char* welcome_message = "Hello World";
+
+int _valid_id = 5;
+int 9invalid = 3;
+
+contact us at support@example.com or sales@my-site.co.uk
+visit https://www.example.com/docs or www.openai.com for more info
+
+call the the office at +966501234567 or the international line +20123456789
+
+<html>
+  <body>
+    <h1>Welcome</h1>
+  </body>
+</html>
+
+password check: "Passw0rd!" "abc123" "P@ssW0rd!2024"
+
+special chars test: a+b=c; 100% done! cost: $50 #trending @mention

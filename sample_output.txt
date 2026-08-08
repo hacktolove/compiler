@@ -1,0 +1,89 @@
+==========================================================
+ The Universal Lexical Analyzer - Token Stream
+==========================================================
+
+[IDENTIFIER] include
+[IDENTIFIER] stdio
+[IDENTIFIER] h
+[IDENTIFIER] int
+[IDENTIFIER] total
+[INTEGER]    100
+[IDENTIFIER] float
+[IDENTIFIER] price
+[FLOAT]      10.5
+[IDENTIFIER] char
+[IDENTIFIER] welcome_message
+[PASSWORD]   "Hello World"  -> length=11 upper=1 lower=1 digit=0 special=0 => WEAK
+[IDENTIFIER] int
+[IDENTIFIER] _valid_id
+[INTEGER]    5
+[IDENTIFIER] int
+[INTEGER]    9
+[IDENTIFIER] invalid
+[INTEGER]    3
+[IDENTIFIER] contact
+[IDENTIFIER] us
+[IDENTIFIER] at
+[EMAIL]      support@example.com
+[IDENTIFIER] or
+[EMAIL]      sales@my-site.co.uk
+[IDENTIFIER] visit
+[URL]        https://www.example.com/docs
+[IDENTIFIER] or
+[URL]        www.openai.com
+[IDENTIFIER] for
+[IDENTIFIER] more
+[IDENTIFIER] info
+[IDENTIFIER] call
+[IDENTIFIER] the
+[IDENTIFIER] the             <-- ** repeated word warning: 'the the' **
+[IDENTIFIER] office
+[IDENTIFIER] at
+[PHONE]      +966501234567  (12 digits after '+')
+[IDENTIFIER] or
+[IDENTIFIER] the
+[IDENTIFIER] international
+[IDENTIFIER] line
+[PHONE]      +20123456789  (11 digits after '+')
+[HTML-TAG]   <html>
+[HTML-TAG]   <body>
+[HTML-TAG]   <h1>
+[IDENTIFIER] Welcome
+[HTML-TAG]   </h1>
+[HTML-TAG]   </body>
+[HTML-TAG]   </html>
+[IDENTIFIER] password
+[IDENTIFIER] check
+[PASSWORD]   "Passw0rd!"  -> length=9 upper=1 lower=1 digit=1 special=1 => STRONG
+[PASSWORD]   "abc123"  -> length=6 upper=0 lower=1 digit=1 special=0 => WEAK
+[PASSWORD]   "P@ssW0rd!2024"  -> length=13 upper=1 lower=1 digit=1 special=1 => STRONG
+[IDENTIFIER] special
+[IDENTIFIER] chars
+[IDENTIFIER] test
+[IDENTIFIER] a
+[IDENTIFIER] b
+[IDENTIFIER] c
+[INTEGER]    100
+[IDENTIFIER] done
+[IDENTIFIER] cost
+[INTEGER]    50
+[IDENTIFIER] trending
+[IDENTIFIER] mention
+
+==========================================================
+ Summary Report
+==========================================================
+Emails found              : 2
+URLs found                : 2
+Phone numbers found       : 2
+HTML tags found           : 6
+Floats found              : 1
+Integers found            : 6
+Identifiers found         : 44
+Redundant word warnings   : 1
+Passwords checked         : 4
+Comments removed          : 2
+Special characters        : 24
+Spaces                    : 58
+Tabs                      : 0
+Newlines                  : 26
